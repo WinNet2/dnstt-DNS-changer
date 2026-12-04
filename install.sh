@@ -1,11 +1,11 @@
 #!/bin/bash
 # ═══════════════════════════════════════════════════════════
 # DNSTT-DNS-Changer Installer / Updater v2.1.0
-# https://github.com/Win-Net/dnstt-DNS-changer
+# https://github.com/WinNet2/dnstt-DNS-changer
 # ═══════════════════════════════════════════════════════════
 
 VERSION="2.1.0"
-REPO="https://raw.githubusercontent.com/Win-Net/dnstt-DNS-changer/main"
+REPO="https://raw.githubusercontent.com/WinNet2/dnstt-DNS-changer/main"
 INSTALL_DIR="/etc/dnstt-DNS-changer"
 SERVICE="dnstt-DNS-changer"
 
@@ -17,7 +17,7 @@ clear
 echo -e "${CYAN}"
 echo "  ╔═════════════════════════════════════════════╗"
 echo "  ║   DNSTT-DNS-Changer v$VERSION                ║"
-echo "  ║   github.com/Win-Net/dnstt-DNS-changer     ║"
+echo "  ║   github.com/WinNet2/dnstt-DNS-changer     ║"
 echo "  ╚═════════════════════════════════════════════╝"
 echo -e "${NC}"
 
