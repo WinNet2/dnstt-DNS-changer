@@ -1,13 +1,13 @@
 #!/bin/bash
 # ═══════════════════════════════════════════════════════════
 # DNSTT-DNS-Changer CLI (winnet-dnstt) v2.1.0
-# https://github.com/Win-Net/dnstt-DNS-changer
+# https://github.com/WinNet2/dnstt-DNS-changer
 # ═══════════════════════════════════════════════════════════
 
 VERSION="2.1.0"
 SERVICE_NAME="dnstt-DNS-changer"
 CONFIG_FILE="/etc/dnstt-DNS-changer/config.conf"
-REPO="https://raw.githubusercontent.com/Win-Net/dnstt-DNS-changer/main"
+REPO="https://raw.githubusercontent.com/WinNet2/dnstt-DNS-changer/main"
 
 RED='\033[0;31m'; GREEN='\033[0;32m'; YELLOW='\033[1;33m'
 PURPLE='\033[0;35m'; CYAN='\033[0;36m'; WHITE='\033[1;37m'
@@ -226,7 +226,7 @@ show_banner() {
     echo "  ║              DNS-CHANGER                              ║"
     echo "  ║                                                       ║"
     echo "  ╠═══════════════════════════════════════════════════════╣"
-    echo -e "  ║  ${WHITE}Version: ${GREEN}$VERSION${CYAN}          ${WHITE}By: ${GREEN}github.com/Win-Net${CYAN}   ║"
+    echo -e "  ║  ${WHITE}Version: ${GREEN}$VERSION${CYAN}          ${WHITE}By: ${GREEN}github.com/WinNet2${CYAN}   ║"
     echo "  ╚═══════════════════════════════════════════════════════╝"
     echo -e "${NC}"
 }
