@@ -1,7 +1,7 @@
 #!/bin/bash
 # ═══════════════════════════════════════════════════════════
 # DNSTT-DNS-Changer v2.1.0 - Fast Scanner
-# https://github.com/Win-Net/dnstt-DNS-changer
+# https://github.com/WinNet2/dnstt-DNS-changer
 # ═══════════════════════════════════════════════════════════
 
 CONFIG_FILE="/etc/dnstt-DNS-changer/config.conf"
