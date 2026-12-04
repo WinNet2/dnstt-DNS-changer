@@ -4,7 +4,7 @@
 
 <br><br>
 
-[![GitHub Stars](https://img.shields.io/github/stars/Win-Net/dnstt-DNS-changer?style=for-the-badge&color=00d2ff)](https://github.com/Win-Net/dnstt-DNS-changer)
+[![GitHub Stars](https://img.shields.io/github/stars/WinNet2/dnstt-DNS-changer?style=for-the-badge&color=00d2ff)](https://github.com/WinNet2/dnstt-DNS-changer)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Linux-blue?style=for-the-badge)]()
 
@@ -34,7 +34,7 @@ DNSTT-DNS-Changer manages multiple DNS servers for your DNSTT tunnel. When one D
 ### Quick Install
 
 ```bash
-bash <(curl -sL https://raw.githubusercontent.com/Win-Net/dnstt-DNS-changer/main/install.sh)
+bash <(curl -sL https://raw.githubusercontent.com/WinNet2/dnstt-DNS-changer/main/install.sh)
 ```
 
 ### After Install
@@ -136,7 +136,7 @@ DNSTT-DNS-Changer چندین سرور DNS رو برای تانل DNSTT مدیر�
 ### نصب سریع
 
 ```bash
-bash <(curl -sL https://raw.githubusercontent.com/Win-Net/dnstt-DNS-changer/main/install.sh)
+bash <(curl -sL https://raw.githubusercontent.com/WinNet2/dnstt-DNS-changer/main/install.sh)
 ```
 
 ### بعد از نصب
