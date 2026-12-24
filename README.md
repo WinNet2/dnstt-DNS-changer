@@ -108,9 +108,9 @@ winnet-dnstt
 ## 🎁 Financial support
 If **WinNet** is useful and practical for you and you would like to support its development, you can support it financially on one of the following crypto networks:
 
-- TON network : `UQAwote266R2INGvHR2DS-B7jeSjIlxZIlx851LNvvHxmwY8`
-- USDT, TRON network(TRC20) : `TFiWcZoGHYZmxkgDb8SMXPGzqj9LXjTsoD`
-- ETH network(ERC20) : `0x626A8Cc39A02929D59C6fB6A928460c5fb074Df6`
+- TON network : `UQBjevGBMmH6fad3ubF60-PecCGnC2lZEZMS_A7X8gfAzdf4`
+- USDT & TRX network(TRC20) : `TVpnd6cXYdZoZ27qFZy3ueL661bkKFx25U`
+
 <div align="center">
 Thank you in advance for your support ❤️🙏
 </div>
@@ -185,9 +185,8 @@ nano /etc/dnstt-DNS-changer/config.conf
 
 ## 🎁 حمایت مالی
 اگر **وین نت** برای شما مفید و کاربردی بوده و مایل هستید از توسعه آن حمایت کنید ، می‌توانید در یکی از شبکه های کریپتو زیر حمایت مالی کنید :
-- TON network : `UQAwote266R2INGvHR2DS-B7jeSjIlxZIlx851LNvvHxmwY8`
-- USDT, TRON network(TRC20) : `TFiWcZoGHYZmxkgDb8SMXPGzqj9LXjTsoD`
-- ETH network(ERC20) : `0x626A8Cc39A02929D59C6fB6A928460c5fb074Df6`
+- TON network : `UQBjevGBMmH6fad3ubF60-PecCGnC2lZEZMS_A7X8gfAzdf4`
+- USDT & TRX network(TRC20) : `TVpnd6cXYdZoZ27qFZy3ueL661bkKFx25U`
 
 <div align="center">
 
